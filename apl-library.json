@@ -1,0 +1,20 @@
+{
+  "name": "rjj",
+  "package": "rjj",
+  "version": "1.0.0",
+  "title": "مكتبة rjj — مكتبة rjj للغة APL للغة APL",
+  "description": "مكتبة rjj للغة APL. كلمات عربية للغة APL تلف حزمة rjj.",
+  "entry": "rjj_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rjj"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rjj"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rjj"
+}
