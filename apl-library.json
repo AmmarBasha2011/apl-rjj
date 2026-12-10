@@ -3,7 +3,7 @@
  "package": "rjj",
  "version": "1.0.0",
  "title": "مكتبة rjj للغة APL",
- "description": "مكتبة rjj للغة APL. كلمات عربية للغة APL تلف حزمة rjj.",
+ "description": "معالج تحليل البيانات من سطر الأوامر بأسماء عربية: الرسوم والتحويل.",
  "entry": "rjj_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
